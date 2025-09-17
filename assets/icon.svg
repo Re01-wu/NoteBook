@@ -1,0 +1,24 @@
+<!-- SVG图标文件 - 记事本编辑器 -->
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="256" height="256" fill="#667eea" rx="24"/>
+  
+  <!-- 记事本主体 -->
+  <rect x="48" y="32" width="160" height="192" fill="#ffffff" rx="8" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- 螺旋环 -->
+  <circle cx="80" cy="64" r="6" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="112" cy="64" r="6" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="144" cy="64" r="6" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="176" cy="64" r="6" fill="none" stroke="#ccc" stroke-width="2"/>
+  
+  <!-- 文本行 -->
+  <line x1="72" y1="96" x2="184" y2="96" stroke="#333" stroke-width="2"/>
+  <line x1="72" y1="120" x2="168" y2="120" stroke="#333" stroke-width="2"/>
+  <line x1="72" y1="144" x2="176" y2="144" stroke="#333" stroke-width="2"/>
+  <line x1="72" y1="168" x2="152" y2="168" stroke="#333" stroke-width="2"/>
+  
+  <!-- 编辑笔图标 -->
+  <path d="M180 180 L195 165 L205 175 L190 190 Z" fill="#ff6b6b"/>
+  <circle cx="200" cy="170" r="3" fill="#ff6b6b"/>
+</svg>
